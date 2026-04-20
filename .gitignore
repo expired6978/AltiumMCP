@@ -1,0 +1,20 @@
+# Build outputs
+dist/
+AltiumMcpPlugin/bin/
+AltiumMcpPlugin/obj/
+AltiumMcpCli/bin/
+AltiumMcpCli/obj/
+AltiumMcpCli/publish/
+
+# NuGet packages
+packages/
+*.nupkg
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# OS
+Thumbs.db
+Desktop.ini
