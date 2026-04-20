@@ -28,9 +28,9 @@ Download the latest release, extract it, then run the deploy script — it will 
 
 Restart Altium Designer. The plugin will appear under **Extensions**.
 
-To start the MCP server, open any design in Altium and run:
+To start the MCP server, open any design in Altium with an open Document:
 
-> **Extensions** -> **Altium MCP**
+> Menu -> **Altium MCP**
 
 The server starts on `localhost:3010`. Connect to it with `altium-mcp` or any MCP client.
 
